@@ -51,6 +51,7 @@ This list covers places that take public app submissions, plus checklists, free 
 
 ## Startup and side project directories
 
+- [codetrendy.com](https://codetrendy.com/) - Directory of new startups, dev tools and online products, organized by category and tech stack. Account needed; paid listings publish right away, and free listings need their badge on your homepage and publish after at least 30 days, shown as Unverified; free tier, paid options.
 - [indietools.app](https://www.indietools.app/) - Directory of indie products and founders. Account needed, and free listings need the IndieTools badge verified on your site before manual review; free tier, paid options. Dofollow once their badge is on your site, and paid plans get a permanent dofollow link.
 - [mediapronet.com](https://mediapronet.com/) - Curated directory of new startups, SaaS tools and indie products. Account needed, and free listings need their badge on your homepage and publish after at least 7 days, shown as Unverified; free tier, paid options.
 - [promoteproject.com](https://www.promoteproject.com/) - Startup directory with articles, jobs and a forum. Account needed, registered with email. Free. Says approved listings get a dofollow link.
