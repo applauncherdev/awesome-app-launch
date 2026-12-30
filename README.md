@@ -62,6 +62,7 @@ This list covers places that take public app submissions, plus checklists, free 
 
 ## Software and SaaS directories
 
+- [Altworthy](https://altworthy.com/) - Directory of alternatives to Big Tech apps. Sign in with an email code to submit for free. Altworthy checks the domain and ownership before publication.
 - [azn8.com](https://azn8.com/) - Directory of SaaS, startup and AI tools, including other directories. Free account by email verification or Google, with no badge, backlink or phone required, and submission also works by API or MCP. Free. Says approved listings get a dofollow link.
 - [citablehub.com](https://citablehub.com/) - AI-readable software directory that lists many kinds of projects. New listings show as pending review. Free. Says approved listings get a dofollow link.
 - [curateclick.com](https://curateclick.com/) - Hand-reviewed catalog of developer tools and products that also links out to other directories. The free tier has a wait, and paid tiers get instant approval; free tier, paid options. Dofollow once their badge is on your site, and paid tiers get dofollow.
